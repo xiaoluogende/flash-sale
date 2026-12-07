@@ -31,3 +31,7 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### 测试目录 ###
+src/test/
+test/
