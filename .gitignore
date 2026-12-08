@@ -35,3 +35,8 @@ build/
 ### 测试目录 ###
 src/test/
 test/
+
+### 日志 ###
+logs/
+*.log
+
